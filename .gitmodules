@@ -1,0 +1,3 @@
+[submodule "android_world"]
+	path = android_world
+	url = git@github.com:whateverzpy/android_world.git
